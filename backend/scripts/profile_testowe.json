@@ -1,0 +1,62 @@
+[
+  {
+    "nazwa": "P1 Junior Frontend",
+    "opis": "Początkujący programista frontendu, chce się rozwijać we frontendzie",
+    "stanowisko": "Frontend Developer",
+    "lata_doswiadczenia": 1,
+    "preferencje": "frontend",
+    "wynik_gallupa": null,
+    "horyzont_miesiecy": 12,
+    "technologie": {"HTML": "średniozaawansowany", "CSS": "średniozaawansowany", "JavaScript": "podstawowy", "Git": "podstawowy"}
+  },
+  {
+    "nazwa": "P2 Mid Backend Java",
+    "opis": "Programista Javy, chce wejść w chmurę",
+    "stanowisko": "Backend Developer",
+    "lata_doswiadczenia": 4,
+    "preferencje": "chmura",
+    "wynik_gallupa": ["Analityk", "Uczenie się", "Odpowiedzialność", "Strateg", "Osiąganie"],
+    "horyzont_miesiecy": 12,
+    "technologie": {"Java": "zaawansowany", "Spring": "zaawansowany", "Hibernate": "średniozaawansowany", "SQL": "średniozaawansowany", "PostgreSQL": "średniozaawansowany", "REST API": "zaawansowany", "Git": "zaawansowany"}
+  },
+  {
+    "nazwa": "P3 Tester manualny",
+    "opis": "Tester manualny, chce przejść do automatyzacji testów",
+    "stanowisko": "Tester / QA Engineer",
+    "lata_doswiadczenia": 2,
+    "preferencje": "testowanie",
+    "wynik_gallupa": ["Dyscyplina", "Rozwaga", "Analityk"],
+    "horyzont_miesiecy": 6,
+    "technologie": {"Testowanie oprogramowania": "średniozaawansowany", "Jira": "średniozaawansowany", "Postman": "podstawowy", "SQL": "podstawowy"}
+  },
+  {
+    "nazwa": "P4 Help Desk",
+    "opis": "Pracownik wsparcia IT, chce przejść do administracji systemami",
+    "stanowisko": "Help Desk / IT Support",
+    "lata_doswiadczenia": 2,
+    "preferencje": "administracja systemami",
+    "wynik_gallupa": null,
+    "horyzont_miesiecy": 12,
+    "technologie": {"Windows": "zaawansowany", "Microsoft 365": "średniozaawansowany", "ITIL": "podstawowy", "ServiceNow": "średniozaawansowany"}
+  },
+  {
+    "nazwa": "P5 Senior DevOps",
+    "opis": "Doświadczony inżynier DevOps z szerokim zestawem technologii (przypadek brzegowy: mało luk)",
+    "stanowisko": "DevOps Engineer",
+    "lata_doswiadczenia": 8,
+    "preferencje": "DevOps",
+    "wynik_gallupa": ["Strateg", "Wiara w siebie", "Dowodzenie"],
+    "horyzont_miesiecy": 12,
+    "technologie": {"Docker": "zaawansowany", "Kubernetes": "zaawansowany", "Terraform": "zaawansowany", "Linux": "zaawansowany", "CI/CD": "zaawansowany", "AWS": "zaawansowany", "Git": "zaawansowany", "Ansible": "średniozaawansowany", "Bash": "zaawansowany", "Python": "średniozaawansowany", "GitHub Actions": "zaawansowany", "Jenkins": "średniozaawansowany", "Prometheus": "średniozaawansowany", "Grafana": "średniozaawansowany"}
+  },
+  {
+    "nazwa": "P6 Senior Tester",
+    "opis": "Doświadczona testerka, chce rozwijać się w kierunku AI",
+    "stanowisko": "Tester / QA Engineer",
+    "lata_doswiadczenia": 11,
+    "preferencje": "AI",
+    "wynik_gallupa": ["Rozwijanie innych", "Indywidualizacja", "Empatia", "Zgodność", "Zbieranie"],
+    "horyzont_miesiecy": 12,
+    "technologie": {"Java": "podstawowy", "Python": "podstawowy", "REST API": "podstawowy", "SQL": "średniozaawansowany", "AWS": "podstawowy", "Microsoft Azure": "podstawowy", "Git": "średniozaawansowany", "Testowanie oprogramowania": "zaawansowany", "Postman": "średniozaawansowany", "Jira": "zaawansowany"}
+  }
+]

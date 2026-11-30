@@ -1,0 +1,92 @@
+/* Prosty, czytelny wygląd zbliżony do makiet z 5.5 (Rys. 4–5). */
+:root {
+  --tlo: #f5f6f8;
+  --karta: #ffffff;
+  --tekst: #1f2329;
+  --szary: #6b7280;
+  --ramka: #d9dce1;
+  --akcent: #1f6feb;
+  --ok: #1a7f37;
+  --luka: #b42318;
+  --ostrzezenie: #fff4ce;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tekst);
+  background: var(--tlo);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { font-size: 1.4rem; margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 0 0 0.75rem; }
+h3 { font-size: 1rem; margin: 1rem 0 0.4rem; }
+small, .podtytul, .legenda { color: var(--szary); }
+a { color: var(--akcent); }
+
+button {
+  font: inherit; padding: 0.5rem 1rem; border-radius: 6px; border: 1px solid var(--akcent);
+  background: var(--akcent); color: #fff; cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: default; }
+button.link { background: none; border: none; color: var(--akcent); padding: 0; text-decoration: underline; }
+button.niebezpieczny { color: var(--luka); }
+input, select { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--ramka); border-radius: 6px; }
+
+.naglowek {
+  display: flex; align-items: center; gap: 2rem; padding: 0.75rem 1.5rem;
+  background: var(--karta); border-bottom: 1px solid var(--ramka);
+}
+.logo { font-weight: 700; }
+.nawigacja { display: flex; flex: 1; border: 1px solid var(--ramka); border-radius: 6px; overflow: hidden; }
+.nawigacja a { flex: 1; text-align: center; padding: 0.45rem; color: var(--tekst); text-decoration: none; }
+.nawigacja a + a { border-left: 1px solid var(--ramka); }
+.nawigacja a.active { background: #e8eefc; font-weight: 600; }
+.tresc { max-width: 960px; margin: 1.5rem auto; padding: 0 1rem; }
+.karta { background: var(--karta); border: 1px solid var(--ramka); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.25rem; }
+.blad { color: var(--luka); }
+.ostrzezenie { background: var(--ostrzezenie); border: 1px solid #e6c34f; border-radius: 6px; padding: 0.6rem 1rem; }
+
+/* Ekran powitalny */
+.powitanie { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; max-width: 1000px; margin: 3rem auto; padding: 0 1rem; }
+.formularz-konta { display: flex; flex-direction: column; gap: 0.9rem; }
+.formularz-konta label { display: flex; flex-direction: column; gap: 0.3rem; }
+.formularz-konta .zgoda { flex-direction: row; align-items: flex-start; gap: 0.6rem; font-size: 0.9rem; }
+
+/* Formularz profilu */
+.formularz-profilu > label, .formularz-profilu .pole {
+  display: grid; grid-template-columns: 240px 1fr; align-items: start; gap: 1rem; margin-bottom: 1rem;
+}
+.formularz-profilu > label > :last-child { max-width: 320px; }
+.podpowiedzi { position: relative; max-width: 320px; }
+.podpowiedzi input { width: 100%; }
+.podpowiedzi ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--ramka); border-top: none; }
+.podpowiedzi li button { width: 100%; text-align: left; background: #fff; color: var(--tekst); border: none; border-radius: 0; }
+.podpowiedzi li button:hover { background: #e8eefc; }
+.technologia { grid-column: 2; display: grid; grid-template-columns: 140px 200px auto; align-items: center; gap: 1rem; }
+.talenty { border: 1px solid var(--ramka); border-radius: 6px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.3rem 1rem; }
+.talenty label { font-size: 0.9rem; }
+.akcje { display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; }
+
+/* Wyniki */
+.mapa { border-collapse: collapse; width: 100%; }
+.mapa th { text-align: left; width: 150px; padding: 0.4rem 0; vertical-align: top; }
+.mapa td span { display: inline-block; margin: 0 1.2rem 0.3rem 0; }
+.posiadana { color: var(--ok); }
+.luka { color: var(--luka); }
+.naglowek-sekcji { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.generowanie { display: flex; gap: 0.5rem; }
+.uzasadnienie { background: #f0f4ff; border-radius: 6px; padding: 0.8rem 1rem; }
+.etap { border-top: 1px solid var(--ramka); padding: 0.5rem 0 0.8rem; }
+.postep { display: flex; align-items: center; gap: 0.6rem; }
+.spinner { width: 18px; height: 18px; border: 3px solid var(--ramka); border-top-color: var(--akcent); border-radius: 50%; animation: obrot 0.8s linear infinite; }
+@keyframes obrot { to { transform: rotate(360deg); } }
+
+/* Rekomendacje */
+.certyfikaty { padding-left: 1.2rem; }
+.certyfikaty li { margin-bottom: 0.3rem; }
+.brak { color: var(--szary); }
+
+/* Trendy */
+.pasek { display: grid; grid-template-columns: 180px 1fr 110px; align-items: center; gap: 1rem; margin-bottom: 0.3rem; }
+.rosnace .pasek { grid-template-columns: 180px 1fr 190px; }
+.wykres { background: #eef0f3; border-radius: 4px; height: 14px; }
+.wykres span { display: block; height: 100%; background: var(--akcent); border-radius: 4px; }
+.wartosc { color: var(--szary); font-size: 0.9rem; }

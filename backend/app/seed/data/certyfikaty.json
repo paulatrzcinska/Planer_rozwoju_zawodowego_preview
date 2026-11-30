@@ -1,0 +1,86 @@
+{
+  "_opis": "Ręczna lista certyfikatów (encja certyfikat) opracowana na podstawie oficjalnych katalogów wystawców. Linki prowadzą do oficjalnych stron certyfikatów; sprawdzone 2026-11-25 (dodane dla wsparcia IT także 2026-11-25). 'technologie' to nazwy znormalizowane ze słownika technologie.json (encja certyfikat_technologia). Poziomy: podstawowy, średniozaawansowany, zaawansowany.",
+  "data_weryfikacji": "2026-11-25",
+  "certyfikaty": [
+    {"nazwa": "AWS Certified Cloud Practitioner", "wystawca": "Amazon Web Services", "poziom": "podstawowy",
+     "link": "https://aws.amazon.com/certification/certified-cloud-practitioner/", "technologie": ["AWS"]},
+    {"nazwa": "AWS Certified Solutions Architect – Associate", "wystawca": "Amazon Web Services", "poziom": "średniozaawansowany",
+     "link": "https://aws.amazon.com/certification/certified-solutions-architect-associate/", "technologie": ["AWS"]},
+    {"nazwa": "AWS Certified Developer – Associate", "wystawca": "Amazon Web Services", "poziom": "średniozaawansowany",
+     "link": "https://aws.amazon.com/certification/certified-developer-associate/", "technologie": ["AWS"]},
+
+    {"nazwa": "Microsoft Certified: Azure Fundamentals (AZ-900)", "wystawca": "Microsoft", "poziom": "podstawowy",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/azure-fundamentals/", "technologie": ["Microsoft Azure"]},
+    {"nazwa": "Microsoft Certified: Azure Developer Associate (AZ-204)", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/azure-developer/", "technologie": ["Microsoft Azure"]},
+    {"nazwa": "Microsoft Certified: Azure Administrator Associate (AZ-104)", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/azure-administrator/", "technologie": ["Microsoft Azure"]},
+    {"nazwa": "Microsoft Certified: Azure AI Fundamentals (AI-900)", "wystawca": "Microsoft", "poziom": "podstawowy",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/azure-ai-fundamentals/", "technologie": ["Microsoft Azure", "Machine Learning"]},
+    {"nazwa": "Microsoft Certified: Azure AI Engineer Associate (AI-102)", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/azure-ai-engineer/", "technologie": ["Microsoft Azure", "LLM"]},
+    {"nazwa": "Microsoft Certified: Azure Data Fundamentals (DP-900)", "wystawca": "Microsoft", "poziom": "podstawowy",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/azure-data-fundamentals/", "technologie": ["Microsoft Azure", "SQL"]},
+    {"nazwa": "Microsoft Certified: DevOps Engineer Expert (AZ-400)", "wystawca": "Microsoft", "poziom": "zaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/devops-engineer/", "technologie": ["Microsoft Azure", "CI/CD", "Git"]},
+    {"nazwa": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/data-analyst-associate/", "technologie": ["Power BI"]},
+
+    {"nazwa": "GitHub Foundations", "wystawca": "GitHub", "poziom": "podstawowy",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/github-foundations/", "technologie": ["Git"]},
+    {"nazwa": "GitHub Actions", "wystawca": "GitHub", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/github-actions/", "technologie": ["GitHub Actions", "CI/CD"]},
+    {"nazwa": "GitHub Copilot", "wystawca": "GitHub", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/github-copilot/", "technologie": ["LLM"]},
+
+    {"nazwa": "Google Cloud Associate Cloud Engineer", "wystawca": "Google Cloud", "poziom": "średniozaawansowany",
+     "link": "https://cloud.google.com/learn/certification/cloud-engineer", "technologie": ["Google Cloud Platform"]},
+    {"nazwa": "Google Cloud Professional Cloud Architect", "wystawca": "Google Cloud", "poziom": "zaawansowany",
+     "link": "https://cloud.google.com/learn/certification/cloud-architect", "technologie": ["Google Cloud Platform"]},
+    {"nazwa": "Google Cloud Professional Data Engineer", "wystawca": "Google Cloud", "poziom": "zaawansowany",
+     "link": "https://cloud.google.com/learn/certification/data-engineer", "technologie": ["Google Cloud Platform", "Apache Spark"]},
+
+    {"nazwa": "Cisco Certified Network Associate (CCNA)", "wystawca": "Cisco", "poziom": "średniozaawansowany",
+     "link": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html", "technologie": ["Sieci komputerowe"]},
+
+    {"nazwa": "ISTQB Certified Tester Foundation Level (CTFL)", "wystawca": "ISTQB", "poziom": "podstawowy",
+     "link": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/", "technologie": ["Testowanie oprogramowania"]},
+    {"nazwa": "ISTQB Certified Tester Advanced Level Test Automation Engineering (CTAL-TAE)", "wystawca": "ISTQB", "poziom": "zaawansowany",
+     "link": "https://istqb.org/certifications/certified-tester-advanced-level-test-automation-engineering-ctal-tae-v2-0/", "technologie": ["Testowanie oprogramowania", "Selenium", "Playwright", "Cypress"]},
+
+    {"nazwa": "Certified Kubernetes Administrator (CKA)", "wystawca": "The Linux Foundation / CNCF", "poziom": "średniozaawansowany",
+     "link": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/", "technologie": ["Kubernetes"]},
+    {"nazwa": "Certified Kubernetes Application Developer (CKAD)", "wystawca": "The Linux Foundation / CNCF", "poziom": "średniozaawansowany",
+     "link": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/", "technologie": ["Kubernetes", "Docker"]},
+
+    {"nazwa": "HashiCorp Certified: Terraform Associate (004)", "wystawca": "HashiCorp", "poziom": "średniozaawansowany",
+     "link": "https://developer.hashicorp.com/certifications/terraform-associate", "technologie": ["Terraform"]},
+
+    {"nazwa": "Professional Scrum Master I (PSM I)", "wystawca": "Scrum.org", "poziom": "podstawowy",
+     "link": "https://www.scrum.org/assessments/professional-scrum-master-i-certification", "technologie": ["Scrum"]},
+
+    {"nazwa": "CompTIA A+", "wystawca": "CompTIA", "poziom": "podstawowy",
+     "link": "https://www.comptia.org/en-us/certifications/a/", "technologie": ["Windows", "Sieci komputerowe", "macOS"]},
+    {"nazwa": "ITIL 4 Foundation", "wystawca": "PeopleCert", "poziom": "podstawowy",
+     "link": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565", "technologie": ["ITIL"]},
+    {"nazwa": "Microsoft 365 Certified: Fundamentals (MS-900)", "wystawca": "Microsoft", "poziom": "podstawowy",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/microsoft-365-fundamentals/", "technologie": ["Microsoft 365"]},
+    {"nazwa": "Microsoft 365 Certified: Endpoint Administrator Associate (MD-102)", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/modern-desktop/", "technologie": ["Intune", "Windows", "Microsoft 365"]},
+    {"nazwa": "Microsoft Certified: Windows Server Hybrid Administrator Associate", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/windows-server-hybrid-administrator/", "technologie": ["Windows Server", "Active Directory", "PowerShell"]},
+    {"nazwa": "Microsoft Certified: Identity and Access Administrator Associate (SC-300)", "wystawca": "Microsoft", "poziom": "średniozaawansowany",
+     "link": "https://learn.microsoft.com/pl-pl/credentials/certifications/identity-and-access-administrator/", "technologie": ["Microsoft Entra ID"]},
+    {"nazwa": "Linux Foundation Certified System Administrator (LFCS)", "wystawca": "The Linux Foundation", "poziom": "średniozaawansowany",
+     "link": "https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/", "technologie": ["Linux", "Bash"]},
+
+    {"nazwa": "CompTIA Security+", "wystawca": "CompTIA", "poziom": "podstawowy",
+     "link": "https://www.comptia.org/en-us/certifications/security/", "technologie": ["Cyberbezpieczeństwo"]},
+
+    {"nazwa": "Oracle Certified Professional: Java SE 17 Developer", "wystawca": "Oracle", "poziom": "średniozaawansowany",
+     "link": "https://learn.oracle.com/ols/learning-path/become-a-java-se-17-developer/117252/118129", "technologie": ["Java"]},
+
+    {"nazwa": "PCAP – Certified Associate Python Programmer", "wystawca": "Python Institute", "poziom": "średniozaawansowany",
+     "link": "https://pythoninstitute.org/pcap", "technologie": ["Python"]}
+  ]
+}

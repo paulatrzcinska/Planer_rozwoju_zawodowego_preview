@@ -1,0 +1,7 @@
+.venv/
+.env
+dane_scrapera/
+__pycache__/
+.pytest_cache/
+tests/
+requirements-dev.txt

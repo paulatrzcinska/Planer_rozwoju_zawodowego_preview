@@ -1,0 +1,64 @@
+# Ciągła integracja: testy backendu i budowanie frontendu.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  backend:
+    name: Backend — testy (pytest)
+    runs-on: ubuntu-latest
+    services:
+      # Osobna baza na potrzeby testów API (jak lokalne planer_test)
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: planer
+          POSTGRES_PASSWORD: planer
+          POSTGRES_DB: planer_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U planer"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      TEST_DATABASE_URL: postgresql+psycopg://planer:planer@localhost:5432/planer_test
+      # Testy nie łączą się z OpenAI (atrapa klienta), więc klucz nie jest potrzebny
+      OPENAI_API_KEY: ""
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: backend/requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -v
+
+  frontend:
+    name: Frontend — kontrola typów i budowanie
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build
+
+  docker:
+    name: Docker — budowanie obrazów
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t planer-backend ./backend
+      - run: docker build -t planer-frontend ./frontend
